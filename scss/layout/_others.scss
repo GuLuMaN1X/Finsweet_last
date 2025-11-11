@@ -1,0 +1,215 @@
+.other {
+    padding: 128px 0px;
+
+    .other_container {
+        padding: 0px 80px;
+        .separator{
+            width: 1282px;
+            height: 1px;
+            width: 100%;
+            background-color: rgba($clr-primary-medium-grey, 0.4);
+            margin-top: 64px;
+        }
+
+        .other-info {
+            @include flex-row-center;
+            gap: 32px;
+
+            .other-info-item {
+                @include flex-column;
+                gap: 16px;
+
+                .other-paragraph {
+                    font-family: $family-primary;
+                    font-weight: 400;
+                    font-size: $font-size-ss;
+                    color: $clr-primary-medium-grey;
+                    line-height: 28px;
+                    letter-spacing: 0px;
+                }
+
+                .other-info-title {
+                    font-family: $family-title;
+                    font-weight: 700;
+                    font-size: $font-size-ll;
+                    color: $clr-primary-black;
+                    line-height: 40px;
+                    letter-spacing: -1px;
+                }
+
+                .author-other {
+                    font-family: $family-primary;
+                    font-weight: 500;
+                    font-size: $font-size-s;
+                    color: $clr-primary-black;
+                    line-height: 20px;
+                    letter-spacing: 0px;
+
+                    span {
+                        color: $clr-primary-purple;
+                    }
+                }
+
+                img {
+                    margin-bottom: 16px;
+                }
+            }
+        }
+
+        .other-title {
+            font-family: $family-title;
+            font-weight: 700;
+            font-size: $font-size-lll;
+            line-height: 48px;
+            letter-spacing: -2px;
+            color: $clr-primary-black;
+            margin-bottom: 64px;
+        }
+    }
+}
+@media (max-width: 850px) and (min-width:476px) {
+    .other {
+    padding: 128px 0px;
+
+    .other_container {
+        padding: 0px 15px;
+        .separator{
+            width: 1282px;
+            height: 1px;
+            width: 100%;
+            background-color: rgba($clr-primary-medium-grey, 0.4);
+            margin-top: 64px;
+        }
+
+        .other-info {
+            @include flex-column-center;
+            justify-content: center;
+            gap: 32px;
+
+            .other-info-item {
+                @include flex-column;
+                gap: 16px;
+
+                .other-paragraph {
+                    font-family: $family-primary;
+                    font-weight: 400;
+                    font-size: $font-size-ss;
+                    color: $clr-primary-medium-grey;
+                    line-height: 28px;
+                    letter-spacing: 0px;
+                }
+
+                .other-info-title {
+                    font-family: $family-title;
+                    font-weight: 700;
+                    font-size: $font-size-ll;
+                    color: $clr-primary-black;
+                    line-height: 40px;
+                    letter-spacing: -1px;
+                }
+
+                .author-other {
+                    font-family: $family-primary;
+                    font-weight: 500;
+                    font-size: $font-size-s;
+                    color: $clr-primary-black;
+                    line-height: 20px;
+                    letter-spacing: 0px;
+
+                    span {
+                        color: $clr-primary-purple;
+                    }
+                }
+
+                img {
+                    max-width: 405px;
+                    margin-bottom: 16px;
+                    width: 100%;
+                }
+            }
+        }
+
+        .other-title {
+            font-family: $family-title;
+            font-weight: 700;
+            font-size: $font-size-lll;
+            line-height: 48px;
+            letter-spacing: -2px;
+            color: $clr-primary-black;
+            margin-bottom: 64px;
+        }
+    }
+}
+}
+@media (max-width: 476px) and (min-width:300px) {
+    .other {
+    padding: 128px 0px;
+
+    .other_container {
+        padding: 0px 15px;
+        .separator{
+            width: 1282px;
+            height: 1px;
+            width: 100%;
+            background-color: rgba($clr-primary-medium-grey, 0.4);
+            margin-top: 64px;
+        }
+
+        .other-info {
+            @include flex-column-center;
+            justify-content: center;
+            gap: 32px;
+
+            .other-info-item {
+                @include flex-column;
+                gap: 16px;
+
+                .other-paragraph {
+                    font-family: $family-primary;
+                    font-weight: 400;
+                    font-size: $font-size-ss;
+                    color: $clr-primary-medium-grey;
+                    line-height: 28px;
+                    letter-spacing: 0px;
+                }
+
+                .other-info-title {
+                    font-family: $family-title;
+                    font-weight: 700;
+                    font-size: $font-size-ll;
+                    color: $clr-primary-black;
+                    line-height: 40px;
+                    letter-spacing: -1px;
+                }
+
+                .author-other {
+                    font-family: $family-primary;
+                    font-weight: 500;
+                    font-size: $font-size-s;
+                    color: $clr-primary-black;
+                    line-height: 20px;
+                    letter-spacing: 0px;
+
+                    span {
+                        color: $clr-primary-purple;
+                    }
+                }
+
+                img {
+                    display: none !important;
+                }
+            }
+        }
+
+        .other-title {
+            font-family: $family-title;
+            font-weight: 700;
+            font-size: $font-size-lll;
+            line-height: 48px;
+            letter-spacing: -2px;
+            color: $clr-primary-black;
+            margin-bottom: 64px;
+        }
+    }
+}
+}

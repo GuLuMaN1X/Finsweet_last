@@ -1,0 +1,489 @@
+.about {
+    padding: 0 0 128px 0;
+
+    .about_container {
+        padding: 0 81px;
+
+        .about_block {
+            background-color: $clr-primary-lavendar;
+            @include flex-row;
+            align-items: center;
+            padding: 98px 108px 96px 80px;
+            gap: 61px;
+
+            .our_mision {
+                max-width: 516px;
+                width: 100%;
+                margin-bottom: 57px;
+
+                .about-info {
+                    font-family: $family-primary;
+                    font-weight: 400;
+                    font-size: $font-size-ss;
+                    line-height: 28px;
+                    letter-spacing: 0px;
+                    color: $clr-primary-medium-grey;
+                    margin-top: 16px;
+                }
+
+                .our_mision-title {
+                    margin-top: 24px;
+                    font-family: $family-title;
+                    font-weight: 700;
+                    font-size: $font-size-ll;
+                    line-height: 40px;
+                    letter-spacing: -1px;
+                    max-width: 494px;
+                    width: 100%;
+                    color: $clr-primary-black;
+                }
+
+                .min-title {
+                    font-family: $family-primary;
+                    font-weight: 600;
+                    font-size: $font-size-ss;
+                    line-height: 20px;
+                    letter-spacing: 3px;
+                    text-transform: uppercase;
+                    color: $clr-primary-black;
+                }
+            }
+
+            .about_us {
+                max-width: 515px;
+                width: 100%;
+
+                .about-btn {
+                    display: inline-block;
+                    font-family: $family-title;
+                    font-weight: 700;
+                    font-size: 18px;
+                    line-height: 32px;
+                    letter-spacing: 0px;
+                    vertical-align: middle;
+                    color: $clr-primary-purple;
+                    margin-top: 16px;
+                }
+
+                .about-info {
+                    font-family: $family-primary;
+                    font-weight: 400;
+                    font-size: $font-size-ss;
+                    line-height: 28px;
+                    letter-spacing: 0px;
+                    color: $clr-primary-medium-grey;
+                    margin-top: 16px;
+                }
+
+                .about-title {
+                    margin-top: 24px;
+                    font-family: $family-title;
+                    font-weight: 700;
+                    font-size: $font-size-lll;
+                    line-height: 48px;
+                    letter-spacing: -2px;
+                    max-width: 494px;
+                    width: 100%;
+                    color: $clr-primary-black;
+                }
+
+                .min-title {
+                    font-family: $family-primary;
+                    font-weight: 600;
+                    font-size: $font-size-ss;
+                    line-height: 20px;
+                    letter-spacing: 3px;
+                    text-transform: uppercase;
+                    color: $clr-primary-black;
+                }
+            }
+        }
+
+        .about-lines {
+            display: flex;
+            width: 100%;
+
+            .first-line {
+                margin-left: 219px;
+                width: 843px;
+                height: 23px;
+                background-color: $clr-primary-yellow;
+            }
+
+            .second-line {
+                width: 282px;
+                height: 23px;
+                background-color: $clr-primary-purple;
+            }
+        }
+    }
+}
+
+@media (max-width: 1352px) and (min-width:850px) {
+    .about {
+        padding: 0 0 128px 0;
+
+        .about_container {
+            padding: 0 81px;
+
+            .about_block {
+                background-color: $clr-primary-lavendar;
+                @include flex-column-center;
+                align-items: center;
+                padding: 98px 0 96px 0;
+                gap: 61px;
+
+                .our_mision {
+                    max-width: 516px;
+                    width: 100%;
+                    margin-bottom: 0px;
+
+                    .about-info {
+                        font-family: $family-primary;
+                        font-weight: 400;
+                        font-size: $font-size-ss;
+                        line-height: 28px;
+                        letter-spacing: 0px;
+                        color: $clr-primary-medium-grey;
+                        margin-top: 16px;
+                    }
+
+                    .our_mision-title {
+                        margin-top: 24px;
+                        font-family: $family-title;
+                        font-weight: 700;
+                        font-size: $font-size-ll;
+                        line-height: 40px;
+                        letter-spacing: -1px;
+                        max-width: 494px;
+                        width: 100%;
+                        color: $clr-primary-black;
+                    }
+
+                    .min-title {
+                        font-family: $family-primary;
+                        font-weight: 600;
+                        font-size: $font-size-ss;
+                        line-height: 20px;
+                        letter-spacing: 3px;
+                        text-transform: uppercase;
+                        color: $clr-primary-black;
+                    }
+                }
+
+                .about_us {
+                    max-width: 515px;
+                    width: 100%;
+
+                    .about-btn {
+                        display: inline-block;
+                        font-family: $family-title;
+                        font-weight: 700;
+                        font-size: 18px;
+                        line-height: 32px;
+                        letter-spacing: 0px;
+                        vertical-align: middle;
+                        color: $clr-primary-purple;
+                        margin-top: 16px;
+                    }
+
+                    .about-info {
+                        font-family: $family-primary;
+                        font-weight: 400;
+                        font-size: $font-size-ss;
+                        line-height: 28px;
+                        letter-spacing: 0px;
+                        color: $clr-primary-medium-grey;
+                        margin-top: 16px;
+                    }
+
+                    .about-title {
+                        margin-top: 24px;
+                        font-family: $family-title;
+                        font-weight: 700;
+                        font-size: $font-size-lll;
+                        line-height: 48px;
+                        letter-spacing: -2px;
+                        max-width: 494px;
+                        width: 100%;
+                        color: $clr-primary-black;
+                    }
+
+                    .min-title {
+                        font-family: $family-primary;
+                        font-weight: 600;
+                        font-size: $font-size-ss;
+                        line-height: 20px;
+                        letter-spacing: 3px;
+                        text-transform: uppercase;
+                        color: $clr-primary-black;
+                    }
+                }
+            }
+
+            .about-lines {
+                display: flex;
+                width: 100%;
+
+                .first-line {
+                    margin-left: 219px;
+                    width: 843px;
+                    height: 23px;
+                    background-color: $clr-primary-yellow;
+                }
+
+                .second-line {
+                    width: 282px;
+                    height: 23px;
+                    background-color: $clr-primary-purple;
+                }
+            }
+        }
+    }
+}
+
+@media (max-width: 850px) and (min-width:586px) {
+    .about {
+        padding: 0 0 128px 0;
+
+        .about_container {
+            padding: 0 15px;
+
+            .about_block {
+                background-color: $clr-primary-lavendar;
+                @include flex-column-center;
+                align-items: center;
+                padding: 38px 0 36px 0;
+                gap: 61px;
+
+                .our_mision {
+                    max-width: 516px;
+                    width: 100%;
+                    margin-bottom: 0px;
+
+                    .about-info {
+                        font-family: $family-primary;
+                        font-weight: 400;
+                        font-size: $font-size-ss;
+                        line-height: 28px;
+                        letter-spacing: 0px;
+                        color: $clr-primary-medium-grey;
+                        margin-top: 16px;
+                    }
+
+                    .our_mision-title {
+                        margin-top: 24px;
+                        font-family: $family-title;
+                        font-weight: 700;
+                        font-size: $font-size-ll;
+                        line-height: 40px;
+                        letter-spacing: -1px;
+                        max-width: 494px;
+                        width: 100%;
+                        color: $clr-primary-black;
+                    }
+
+                    .min-title {
+                        font-family: $family-primary;
+                        font-weight: 600;
+                        font-size: $font-size-ss;
+                        line-height: 20px;
+                        letter-spacing: 3px;
+                        text-transform: uppercase;
+                        color: $clr-primary-black;
+                    }
+                }
+
+                .about_us {
+                    max-width: 515px;
+                    width: 100%;
+
+                    .about-btn {
+                        display: inline-block;
+                        font-family: $family-title;
+                        font-weight: 700;
+                        font-size: 18px;
+                        line-height: 32px;
+                        letter-spacing: 0px;
+                        vertical-align: middle;
+                        color: $clr-primary-purple;
+                        margin-top: 16px;
+                    }
+
+                    .about-info {
+                        font-family: $family-primary;
+                        font-weight: 400;
+                        font-size: $font-size-ss;
+                        line-height: 28px;
+                        letter-spacing: 0px;
+                        color: $clr-primary-medium-grey;
+                        margin-top: 16px;
+                    }
+
+                    .about-title {
+                        margin-top: 24px;
+                        font-family: $family-title;
+                        font-weight: 700;
+                        font-size: $font-size-lll;
+                        line-height: 48px;
+                        letter-spacing: -2px;
+                        max-width: 494px;
+                        width: 100%;
+                        color: $clr-primary-black;
+                    }
+
+                    .min-title {
+                        font-family: $family-primary;
+                        font-weight: 600;
+                        font-size: $font-size-ss;
+                        line-height: 20px;
+                        letter-spacing: 3px;
+                        text-transform: uppercase;
+                        color: $clr-primary-black;
+                    }
+                }
+            }
+
+            .about-lines {
+                display: flex;
+                width: 100%;
+
+                .first-line {
+                    margin-left: 219px;
+                    width: 843px;
+                    height: 23px;
+                    background-color: $clr-primary-yellow;
+                }
+
+                .second-line {
+                    width: 282px;
+                    height: 23px;
+                    background-color: $clr-primary-purple;
+                }
+            }
+        }
+    }
+}
+
+@media (max-width: 586px) and (min-width:300px) {
+    .about {
+        padding: 0 0 128px 0;
+
+        .about_container {
+            padding: 0 15px;
+
+            .about_block {
+                background-color: $clr-primary-lavendar;
+                @include flex-column-center;
+                align-items: center;
+                padding: 38px 15px 36px 15px;
+                gap: 61px;
+
+                .our_mision {
+                    max-width: 516px;
+                    width: 100%;
+                    margin-bottom: 0px;
+
+                    .about-info {
+                        font-family: $family-primary;
+                        font-weight: 400;
+                        font-size: $font-size-s;
+                        line-height: 28px;
+                        letter-spacing: 0px;
+                        color: $clr-primary-medium-grey;
+                        margin-top: 16px;
+                    }
+
+                    .our_mision-title {
+                        margin-top: 24px;
+                        font-family: $family-title;
+                        font-weight: 700;
+                        font-size: $font-size-l;
+                        line-height: 40px;
+                        letter-spacing: -1px;
+                        max-width: 494px;
+                        width: 100%;
+                        color: $clr-primary-black;
+                    }
+
+                    .min-title {
+                        font-family: $family-primary;
+                        font-weight: 600;
+                        font-size: $font-size-ss;
+                        line-height: 20px;
+                        letter-spacing: 3px;
+                        text-transform: uppercase;
+                        color: $clr-primary-black;
+                    }
+                }
+
+                .about_us {
+                    max-width: 515px;
+                    width: 100%;
+
+                    .about-btn {
+                        display: inline-block;
+                        font-family: $family-title;
+                        font-weight: 700;
+                        font-size: 18px;
+                        line-height: 32px;
+                        letter-spacing: 0px;
+                        vertical-align: middle;
+                        color: $clr-primary-purple;
+                        margin-top: 16px;
+                    }
+
+                    .about-info {
+                        font-family: $family-primary;
+                        font-weight: 400;
+                        font-size: $font-size-s;
+                        line-height: 28px;
+                        letter-spacing: 0px;
+                        color: $clr-primary-medium-grey;
+                        margin-top: 16px;
+                    }
+
+                    .about-title {
+                        margin-top: 24px;
+                        font-family: $family-title;
+                        font-weight: 700;
+                        font-size: $font-size-ll;
+                        line-height: 48px;
+                        letter-spacing: -2px;
+                        max-width: 494px;
+                        width: 100%;
+                        color: $clr-primary-black;
+                    }
+
+                    .min-title {
+                        font-family: $family-primary;
+                        font-weight: 600;
+                        font-size: $font-size-ss;
+                        line-height: 20px;
+                        letter-spacing: 3px;
+                        text-transform: uppercase;
+                        color: $clr-primary-black;
+                    }
+                }
+            }
+
+            .about-lines {
+                display: flex;
+                width: 100%;
+
+                .first-line {
+                    margin-left: 119px;
+                    width: 843px;
+                    height: 23px;
+                    background-color: $clr-primary-yellow;
+                }
+
+                .second-line {
+                    width: 282px;
+                    height: 23px;
+                    background-color: $clr-primary-purple;
+                }
+            }
+        }
+    }
+}

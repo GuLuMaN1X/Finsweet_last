@@ -1,0 +1,357 @@
+.posts-inner {
+    padding: 128px 0px;
+
+    .posts-inner_container {
+        padding: 0px 80px;
+        @include flex-column-center;
+        justify-content: center;
+
+        .blog_post_info {
+            max-width: 843px;
+            width: 100%;
+            padding: 64px 0 0 0;
+
+            .pensil:not(:last-child) {
+                margin-bottom: 48px;
+            }
+
+            .list-post {
+                margin-left: 23px;
+                margin-bottom: 24px;
+
+                .list-post-item {
+                    list-style-type: disc !important;
+                    font-family: $family-title;
+                    font-weight: 700;
+                    font-size: $font-size-l;
+                    color: $clr-primary-dark-grey;
+                    line-height: 32px;
+                    letter-spacing: 0px;
+                }
+            }
+
+            .paragraph-info {
+                font-family: $family-primary;
+                font-weight: 400;
+                font-size: $font-size-ss;
+                color: $clr-primary-medium-grey;
+                line-height: 28px;
+                letter-spacing: 0px;
+                margin-bottom: 24px;
+            }
+
+            .post-info-title {
+                font-family: $family-title;
+                font-weight: 700;
+                font-size: $font-size-lll;
+                color: $clr-primary-black;
+                line-height: 48px;
+                letter-spacing: -2px;
+                margin-bottom: 16px;
+            }
+        }
+
+        .post_header {
+            max-width: 768px;
+            width: 100%;
+            @include flex-column;
+            margin-bottom: 64px;
+
+            .category-label {
+                @include flex-row-center;
+                gap: 8px;
+
+                .min-title {
+                    font-family: $family-title;
+                    font-weight: 700;
+                    font-size: $font-size-l;
+                    color: $clr-primary-black;
+                    line-height: 32px;
+                    letter-spacing: 0px;
+                }
+            }
+
+            .post-title {
+                margin-bottom: 34px;
+                font-family: $family-title;
+                font-weight: 700;
+                font-size: $font-size-x;
+                color: $clr-primary-black;
+                line-height: 64px;
+                letter-spacing: -2px;
+            }
+
+            .profile-posts {
+                @include flex-row-center;
+                gap: 11px;
+                margin-bottom: 24px;
+
+                .profile-info-posts {
+                    @include flex-column;
+                    gap: 0px;
+
+                    .paragraph-post {
+                        font-family: $family-primary;
+                        font-weight: 400;
+                        font-size: $font-size-ss;
+                        color: $clr-primary-medium-grey;
+                        line-height: 28px;
+                        letter-spacing: 0px;
+
+                    }
+
+                    .name-author-post {
+                        font-family: $family-title;
+                        font-weight: 700;
+                        font-size: $font-size-ll;
+                        line-height: 40px;
+                        letter-spacing: -1px;
+                        color: $clr-primary-purple;
+                    }
+                }
+            }
+        }
+    }
+}
+
+@media (max-width: 850px) and (min-width:476px) {
+    .posts-inner {
+        padding: 128px 0px;
+
+        .posts-inner_container {
+            padding: 0px 15px;
+            @include flex-column-center;
+            justify-content: center;
+
+            .blog_post_info {
+                max-width: 843px;
+                width: 100%;
+                padding: 64px 0 0 0;
+
+                .pensil:not(:last-child) {
+                    margin-bottom: 48px;
+                }
+
+                .list-post {
+                    margin-left: 23px;
+                    margin-bottom: 24px;
+                    gap: 4px;
+
+                    .list-post-item {
+                        list-style-type: disc !important;
+                        font-family: $family-title;
+                        font-weight: 700;
+                        font-size: $font-size-l;
+                        color: $clr-primary-dark-grey;
+                        line-height: 32px;
+                        letter-spacing: 0px;
+                    }
+                }
+
+                .paragraph-info {
+                    font-family: $family-primary;
+                    font-weight: 400;
+                    font-size: $font-size-ss;
+                    color: $clr-primary-medium-grey;
+                    line-height: 28px;
+                    letter-spacing: 0px;
+                    margin-bottom: 24px;
+                }
+
+                .post-info-title {
+                    font-family: $family-title;
+                    font-weight: 700;
+                    font-size: $font-size-lll;
+                    color: $clr-primary-black;
+                    line-height: 48px;
+                    letter-spacing: -2px;
+                    margin-bottom: 16px;
+                }
+            }
+
+            .post_header {
+                max-width: 768px;
+                width: 100%;
+                @include flex-column;
+                margin-bottom: 64px;
+
+                .category-label {
+                    @include flex-row-center;
+                    gap: 8px;
+
+                    .min-title {
+                        font-family: $family-title;
+                        font-weight: 700;
+                        font-size: $font-size-l;
+                        color: $clr-primary-black;
+                        line-height: 32px;
+                        letter-spacing: 0px;
+                    }
+                }
+
+                .post-title {
+                    margin-bottom: 34px;
+                    font-family: $family-title;
+                    font-weight: 700;
+                    font-size: $font-size-x;
+                    color: $clr-primary-black;
+                    line-height: 64px;
+                    letter-spacing: -2px;
+                }
+
+                .profile-posts {
+                    @include flex-row-center;
+                    gap: 11px;
+                    margin-bottom: 24px;
+
+                    .profile-info-posts {
+                        @include flex-column;
+                        gap: 0px;
+
+                        .paragraph-post {
+                            font-family: $family-primary;
+                            font-weight: 400;
+                            font-size: $font-size-ss;
+                            color: $clr-primary-medium-grey;
+                            line-height: 28px;
+                            letter-spacing: 0px;
+
+                        }
+
+                        .name-author-post {
+                            font-family: $family-title;
+                            font-weight: 700;
+                            font-size: $font-size-ll;
+                            line-height: 40px;
+                            letter-spacing: -1px;
+                            color: $clr-primary-purple;
+                        }
+                    }
+                }
+            }
+        }
+    }
+}
+
+@media (max-width: 476px) and (min-width:300px) {
+    .posts-inner {
+        padding: 128px 0px;
+
+        .posts-inner_container {
+            padding: 0px 15px;
+            @include flex-column-center;
+            justify-content: center;
+
+            .blog_post_info {
+                max-width: 843px;
+                width: 100%;
+                padding: 64px 0 0 0;
+
+                .pensil:not(:last-child) {
+                    margin-bottom: 48px;
+                }
+
+                .list-post {
+                    margin-left: 23px;
+                    margin-bottom: 24px;
+                    gap: 4px;
+
+                    .list-post-item {
+                        list-style-type: disc !important;
+                        font-family: $family-title;
+                        font-weight: 700;
+                        font-size: $font-size-l;
+                        color: $clr-primary-dark-grey;
+                        line-height: 32px;
+                        letter-spacing: 0px;
+                    }
+                }
+
+                .paragraph-info {
+                    font-family: $family-primary;
+                    font-weight: 400;
+                    font-size: $font-size-ss;
+                    color: $clr-primary-medium-grey;
+                    line-height: 28px;
+                    letter-spacing: 0px;
+                    margin-bottom: 24px;
+                }
+
+                .post-info-title {
+                    font-family: $family-title;
+                    font-weight: 700;
+                    font-size: $font-size-lll;
+                    color: $clr-primary-black;
+                    line-height: 48px;
+                    letter-spacing: -2px;
+                    margin-bottom: 16px;
+                }
+            }
+
+            .niger {
+                display: none !important;
+            }
+
+            .post_header {
+                max-width: 768px;
+                width: 100%;
+                @include flex-column;
+                margin-bottom: 0px;
+
+                .category-label {
+                    @include flex-row-center;
+                    gap: 8px;
+
+                    .min-title {
+                        font-family: $family-title;
+                        font-weight: 700;
+                        font-size: $font-size-l;
+                        color: $clr-primary-black;
+                        line-height: 32px;
+                        letter-spacing: 0px;
+                    }
+                }
+
+                .post-title {
+                    margin-bottom: 34px;
+                    font-family: $family-title;
+                    font-weight: 700;
+                    font-size: $font-size-x;
+                    color: $clr-primary-black;
+                    line-height: 64px;
+                    letter-spacing: -2px;
+                }
+
+                .profile-posts {
+                    @include flex-row-center;
+                    gap: 11px;
+                    margin-bottom: 24px;
+
+                    .profile-info-posts {
+                        @include flex-column;
+                        gap: 0px;
+
+                        .paragraph-post {
+                            font-family: $family-primary;
+                            font-weight: 400;
+                            font-size: $font-size-ss;
+                            color: $clr-primary-medium-grey;
+                            line-height: 28px;
+                            letter-spacing: 0px;
+
+                        }
+
+                        .name-author-post {
+                            font-family: $family-title;
+                            font-weight: 700;
+                            font-size: $font-size-ll;
+                            line-height: 40px;
+                            letter-spacing: -1px;
+                            color: $clr-primary-purple;
+                        }
+                    }
+                }
+            }
+        }
+    }
+}

@@ -1,0 +1,130 @@
+.author-posts {
+    padding: 128px 0;
+
+    .author-posts_container {
+        padding: 0 80px;
+
+        .author-posts-info {
+            @include flex-column;
+            gap: 64px;
+
+            .author-posts-info-item {
+                @include flex-row-center;
+                gap: 32px;
+
+                .paragraph-author-post {
+                    font-family: $family-primary;
+                    font-weight: 400;
+                    font-size: $font-size-ss;
+                    color: $clr-primary-medium-grey;
+                    line-height: 28px;
+                    letter-spacing: 0px;
+                }
+
+                .author-posts-info-content {
+                    @include flex-column;
+                    gap: 16px;
+                    max-width: 580px;
+                    width: 100%;
+
+                    .author-post-info-title {
+                        font-family: $family-title;
+                        font-weight: 700;
+                        font-size: $font-size-lll;
+                        color: $clr-primary-black;
+                        line-height: 48px;
+                        letter-spacing: -2px;
+                    }
+
+                    .min-title {
+                        margin-bottom: 4px;
+                        font-family: $family-primary;
+                        font-weight: 600;
+                        font-size: $font-size-ss;
+                        color: $clr-primary-purple;
+                        line-height: 20px;
+                        letter-spacing: 3px;
+                        text-transform: uppercase;
+                    }
+                }
+            }
+        }
+
+        .author-posts-title {
+            font-family: $family-title;
+            font-weight: 700;
+            font-size: $font-size-x;
+            color: $clr-primary-black;
+            line-height: 64px;
+            letter-spacing: -2px;
+            margin-bottom: 64px;
+        }
+    }
+}
+
+@media (max-width:850px) and (min-width:300px) {
+    .author-posts {
+        padding: 128px 0;
+
+        .author-posts_container {
+            padding: 0 15px;
+
+            .author-posts-info {
+                @include flex-column;
+                gap: 64px;
+
+                .author-posts-info-item {
+                    @include flex-column;
+                    gap: 32px;
+
+                    .paragraph-author-post {
+                        font-family: $family-primary;
+                        font-weight: 400;
+                        font-size: $font-size-ss;
+                        color: $clr-primary-medium-grey;
+                        line-height: 28px;
+                        letter-spacing: 0px;
+                    }
+
+                    .author-posts-info-content {
+                        @include flex-column;
+                        gap: 16px;
+                        max-width: 580px;
+                        width: 100%;
+                        text-align: center;
+
+                        .author-post-info-title {
+                            font-family: $family-title;
+                            font-weight: 700;
+                            font-size: $font-size-lll;
+                            color: $clr-primary-black;
+                            line-height: 48px;
+                            letter-spacing: -2px;
+                        }
+
+                        .min-title {
+                            margin-bottom: 4px;
+                            font-family: $family-primary;
+                            font-weight: 600;
+                            font-size: $font-size-ss;
+                            color: $clr-primary-purple;
+                            line-height: 20px;
+                            letter-spacing: 3px;
+                            text-transform: uppercase;
+                        }
+                    }
+                }
+            }
+
+            .author-posts-title {
+                font-family: $family-title;
+                font-weight: 700;
+                font-size: $font-size-x;
+                color: $clr-primary-black;
+                line-height: 64px;
+                letter-spacing: -2px;
+                margin-bottom: 64px;
+            }
+        }
+    }
+}

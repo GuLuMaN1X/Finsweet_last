@@ -1,0 +1,481 @@
+.footer {
+    background-color: $clr-primary-black;
+
+    .footer_container {
+        padding: 61px 81px;
+
+        .footer-bottom {
+            @include flex-row;
+            align-items: flex-start !important;
+
+            .contact-information {
+                @include flex-column;
+
+                .email-footer {
+                    font-family: $family-primary;
+                    font-weight: 400;
+                    font-size: $font-size-ss;
+                    color: rgba($clr-primary-white, 0.5);
+                    line-height: 28px;
+                    letter-spacing: 0px;
+                }
+
+                .addres-footer {
+                    font-family: $family-primary;
+                    font-weight: 400;
+                    font-size: $font-size-ss;
+                    color: rgba($clr-primary-white, 0.5);
+                    line-height: 28px;
+                    letter-spacing: 0px;
+                }
+            }
+        }
+
+        .CTA {
+            @include flex-row;
+            background-color: rgba($clr-primary-white, 0.1);
+            padding: 80px 64px;
+            margin-bottom: 48px;
+
+            .main_btn {
+                display: inline-flex;
+                max-width: 205px;
+                background-color: $clr-primary-yellow;
+                padding: 16px 48px;
+                font-weight: 700;
+                font-size: 18px;
+                line-height: 24px;
+                letter-spacing: 0px;
+                vertical-align: middle;
+                color: $clr-primary-black;
+                font-family: $family-title;
+                transition: $transition-fast;
+
+                &:hover {
+                    background-color: $clr-primary-black;
+                    color: $clr-primary-yellow;
+                }
+
+                &:active {
+                    background-color: #000;
+                    color: $clr-primary-yellow;
+                }
+            }
+
+            .CTA-input {
+                max-width: 323px;
+                width: 100%;
+                border: 1px solid $clr-primary-dark-grey;
+                padding: 14px 124px 14px 24.92px;
+                font-family: $family-primary;
+                font-weight: 400;
+                font-size: $font-size-ss;
+                line-height: 28px;
+                letter-spacing: 0px;
+                vertical-align: middle;
+
+                &::placeholder {
+                    color: $clr-primary-medium-grey;
+                }
+            }
+
+            .CTA-title {
+                font-family: $family-title;
+                font-weight: 700;
+                font-size: $font-size-lll;
+                line-height: 48px;
+                letter-spacing: -2px;
+                vertical-align: middle;
+                color: $clr-primary-white;
+                max-width: 562px;
+                width: 100%;
+            }
+        }
+
+        .footer-header {
+            @include flex-row;
+            margin-bottom: 54px;
+
+            .footer-list {
+                @include flex-row;
+                gap: 24px;
+
+                .footer-list-item {
+                    font-family: $family-primary;
+                    font-weight: 400;
+                    font-size: $font-size-ss;
+                    color: $clr-primary-white;
+                    line-height: 28px;
+                    letter-spacing: 0px;
+                    vertical-align: middle;
+                }
+            }
+        }
+    }
+}
+
+@media (max-width: 1026px) and (min-width:850px) {
+    .footer {
+        background-color: $clr-primary-black;
+
+        .footer_container {
+            padding: 61px 81px;
+
+            .footer-bottom {
+                @include flex-row;
+                align-items: flex-start !important;
+
+                .contact-information {
+                    @include flex-column;
+
+                    .email-footer {
+                        font-family: $family-primary;
+                        font-weight: 400;
+                        font-size: $font-size-ss;
+                        color: rgba($clr-primary-white, 0.5);
+                        line-height: 28px;
+                        letter-spacing: 0px;
+                    }
+
+                    .addres-footer {
+                        font-family: $family-primary;
+                        font-weight: 400;
+                        font-size: $font-size-ss;
+                        color: rgba($clr-primary-white, 0.5);
+                        line-height: 28px;
+                        letter-spacing: 0px;
+                    }
+                }
+            }
+
+            .CTA {
+                @include flex-column-center;
+                justify-content: center;
+                background-color: rgba($clr-primary-white, 0.1);
+                padding: 80px 64px;
+                margin-bottom: 48px;
+                gap: 24px;
+
+                .main_btn {
+                    display: inline-flex;
+                    max-width: 205px;
+                    background-color: $clr-primary-yellow;
+                    padding: 16px 48px;
+                    font-weight: 700;
+                    font-size: 18px;
+                    line-height: 24px;
+                    letter-spacing: 0px;
+                    vertical-align: middle;
+                    color: $clr-primary-black;
+                    font-family: $family-title;
+                    transition: $transition-fast;
+
+                    &:hover {
+                        background-color: $clr-primary-black;
+                        color: $clr-primary-yellow;
+                    }
+
+                    &:active {
+                        background-color: #000;
+                        color: $clr-primary-yellow;
+                    }
+                }
+
+                .CTA-input {
+                    max-width: 323px;
+                    width: 100%;
+                    border: 1px solid $clr-primary-dark-grey;
+                    padding: 14px 112px 14px 24.92px;
+                    font-family: $family-primary;
+                    font-weight: 400;
+                    font-size: $font-size-ss;
+                    line-height: 28px;
+                    letter-spacing: 0px;
+                    vertical-align: middle;
+
+                    &::placeholder {
+                        color: $clr-primary-medium-grey;
+                    }
+                }
+
+                .CTA-title {
+                    text-align: center;
+                    font-family: $family-title;
+                    font-weight: 700;
+                    font-size: $font-size-lll;
+                    line-height: 48px;
+                    letter-spacing: -2px;
+                    vertical-align: middle;
+                    color: $clr-primary-white;
+                    max-width: 562px;
+                    width: 100%;
+                }
+            }
+
+            .footer-header {
+                @include flex-row;
+                margin-bottom: 54px;
+
+                .footer-list {
+                    @include flex-row;
+                    gap: 24px;
+
+                    .footer-list-item {
+                        font-family: $family-primary;
+                        font-weight: 400;
+                        font-size: $font-size-ss;
+                        color: $clr-primary-white;
+                        line-height: 28px;
+                        letter-spacing: 0px;
+                        vertical-align: middle;
+                    }
+                }
+            }
+        }
+    }
+}
+
+@media (max-width: 850px) and (min-width:600px) {
+    .footer {
+        background-color: $clr-primary-black;
+
+        .footer_container {
+            padding: 61px 15px;
+
+            .footer-bottom {
+                @include flex-row;
+                align-items: flex-start !important;
+
+                .contact-information {
+                    @include flex-column;
+
+                    .email-footer {
+                        font-family: $family-primary;
+                        font-weight: 400;
+                        font-size: $font-size-ss;
+                        color: rgba($clr-primary-white, 0.5);
+                        line-height: 28px;
+                        letter-spacing: 0px;
+                    }
+
+                    .addres-footer {
+                        font-family: $family-primary;
+                        font-weight: 400;
+                        font-size: $font-size-ss;
+                        color: rgba($clr-primary-white, 0.5);
+                        line-height: 28px;
+                        letter-spacing: 0px;
+                    }
+                }
+            }
+
+            .CTA {
+                @include flex-column-center;
+                justify-content: center;
+                background-color: rgba($clr-primary-white, 0.1);
+                padding: 80px 64px;
+                margin-bottom: 48px;
+                gap: 24px;
+
+                .main_btn {
+                    display: inline-flex;
+                    max-width: 205px;
+                    background-color: $clr-primary-yellow;
+                    padding: 16px 48px;
+                    font-weight: 700;
+                    font-size: 18px;
+                    line-height: 24px;
+                    letter-spacing: 0px;
+                    vertical-align: middle;
+                    color: $clr-primary-black;
+                    font-family: $family-title;
+                    transition: $transition-fast;
+
+                    &:hover {
+                        background-color: $clr-primary-black;
+                        color: $clr-primary-yellow;
+                    }
+
+                    &:active {
+                        background-color: #000;
+                        color: $clr-primary-yellow;
+                    }
+                }
+
+                .CTA-input {
+                    max-width: 323px;
+                    width: 100%;
+                    border: 1px solid $clr-primary-dark-grey;
+                    padding: 14px 112px 14px 24.92px;
+                    font-family: $family-primary;
+                    font-weight: 400;
+                    font-size: $font-size-ss;
+                    line-height: 28px;
+                    letter-spacing: 0px;
+                    vertical-align: middle;
+
+                    &::placeholder {
+                        color: $clr-primary-medium-grey;
+                    }
+                }
+
+                .CTA-title {
+                    text-align: center;
+                    font-family: $family-title;
+                    font-weight: 700;
+                    font-size: $font-size-lll;
+                    line-height: 48px;
+                    letter-spacing: -2px;
+                    vertical-align: middle;
+                    color: $clr-primary-white;
+                    max-width: 562px;
+                    width: 100%;
+                }
+            }
+
+            .footer-header {
+                @include flex-row;
+                margin-bottom: 54px;
+                .footer-list {
+                    @include flex-row;
+                    gap: 24px;
+
+                    .footer-list-item {
+                        font-family: $family-primary;
+                        font-weight: 400;
+                        font-size: $font-size-ss;
+                        color: $clr-primary-white;
+                        line-height: 28px;
+                        letter-spacing: 0px;
+                        vertical-align: middle;
+                    }
+                }
+            }
+        }
+    }
+}
+@media (max-width: 600px) and (min-width:300px) {
+      .footer {
+        background-color: $clr-primary-black;
+
+        .footer_container {
+            padding: 61px 15px;
+
+            .footer-bottom {
+                @include flex-column;
+                gap: 16px;
+                justify-content: center;
+                align-items: center !important;
+
+                .contact-information {
+                    @include flex-column;
+                    text-align: center;
+                    .email-footer {
+                        font-family: $family-primary;
+                        font-weight: 400;
+                        font-size: $font-size-ss;
+                        color: rgba($clr-primary-white, 0.5);
+                        line-height: 28px;
+                        letter-spacing: 0px;
+                    }
+
+                    .addres-footer {
+                        font-family: $family-primary;
+                        font-weight: 400;
+                        font-size: $font-size-ss;
+                        color: rgba($clr-primary-white, 0.5);
+                        line-height: 28px;
+                        letter-spacing: 0px;
+                    }
+                }
+            }
+
+            .CTA {
+                @include flex-column-center;
+                justify-content: center;
+                background-color: rgba($clr-primary-white, 0.1);
+                padding: 80px 15px;
+                margin-bottom: 48px;
+                gap: 24px;
+
+                .main_btn {
+                    display: inline-flex;
+                    max-width: 205px;
+                    background-color: $clr-primary-yellow;
+                    padding: 16px 48px;
+                    font-weight: 700;
+                    font-size: 18px;
+                    line-height: 24px;
+                    letter-spacing: 0px;
+                    vertical-align: middle;
+                    color: $clr-primary-black;
+                    font-family: $family-title;
+                    transition: $transition-fast;
+
+                    &:hover {
+                        background-color: $clr-primary-black;
+                        color: $clr-primary-yellow;
+                    }
+
+                    &:active {
+                        background-color: #000;
+                        color: $clr-primary-yellow;
+                    }
+                }
+
+                .CTA-input {
+                    max-width: 323px;
+                    width: 100%;
+                    border: 1px solid $clr-primary-dark-grey;
+                    padding: 14px 24px 14px 12px;
+                    font-family: $family-primary;
+                    font-weight: 400;
+                    font-size: $font-size-ss;
+                    line-height: 28px;
+                    letter-spacing: 0px;
+                    vertical-align: middle;
+
+                    &::placeholder {
+                        color: $clr-primary-medium-grey;
+                    }
+                }
+
+                .CTA-title {
+                    text-align: center;
+                    font-family: $family-title;
+                    font-weight: 700;
+                    font-size: $font-size-lll;
+                    line-height: 48px;
+                    letter-spacing: -2px;
+                    vertical-align: middle;
+                    color: $clr-primary-white;
+                    max-width: 562px;
+                    width: 100%;
+                }
+            }
+
+            .footer-header {
+                @include flex-column;
+                justify-content: center;
+                gap: 24px;
+                margin-bottom: 54px;
+                .footer-list {
+                    @include flex-row;
+                    flex-wrap: wrap;
+                    gap: 24px;
+
+                    .footer-list-item {
+                        cursor: pointer;
+                        font-family: $family-primary;
+                        font-weight: 400;
+                        font-size: $font-size-ss;
+                        color: $clr-primary-white;
+                        line-height: 28px;
+                        letter-spacing: 0px;
+                        vertical-align: middle;
+                    }
+                }
+            }
+        }
+    }
+}

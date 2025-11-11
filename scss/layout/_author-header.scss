@@ -1,0 +1,353 @@
+.author-header {
+    background-color: $clr-primary-lavendar;
+    padding: 128px 0 0 0;
+
+    .author-header_container {
+        padding: 0 280px 0 208px;
+
+        .about-lines {
+            margin-top: 104px;
+            display: flex;
+            width: 100%;
+
+            .first-line {
+                width: 843px;
+                height: 23px;
+                background-color: $clr-primary-yellow;
+            }
+
+            .second-line {
+                width: 282px;
+                height: 23px;
+                background-color: $clr-primary-purple;
+            }
+        }
+
+        .author-header-info {
+            @include flex-row-center;
+            gap: 32px;
+
+            .author-header-content {
+                @include flex-column;
+                gap: 24px;
+                max-width: 669px;
+                width: 100%;
+
+                .paragraph-header-author {
+                    font-family: $family-primary;
+                    font-weight: 400;
+                    font-size: $font-size-ss;
+                    color: $clr-primary-medium-grey;
+                    line-height: 28px;
+                    letter-spacing: 0px;
+                    vertical-align: middle;
+                }
+
+                .author-header-title {
+                    font-family: $family-title;
+                    font-weight: 700;
+                    font-size: $font-size-x;
+                    color: $clr-primary-black;
+                    line-height: 64px;
+                    letter-spacing: -2px;
+                    vertical-align: middle;
+                }
+
+                .social-wrapper {
+                    max-width: 112px;
+                    width: 100%;
+                }
+            }
+
+            .man-image {
+                max-width: 251px;
+                width: 100%;
+                min-height: 294px;
+            }
+        }
+    }
+}
+@media (max-width: 1250px) and (min-width:1024px) {
+    .author-header {
+    background-color: $clr-primary-lavendar;
+    padding: 128px 0 0 0;
+
+    .author-header_container {
+        padding: 0 108px 0 108px;
+
+        .about-lines {
+            margin-top: 104px;
+            display: flex;
+            width: 100%;
+
+            .first-line {
+                width: 843px;
+                height: 23px;
+                background-color: $clr-primary-yellow;
+            }
+
+            .second-line {
+                width: 282px;
+                height: 23px;
+                background-color: $clr-primary-purple;
+            }
+        }
+
+        .author-header-info {
+            @include flex-row-center;
+            gap: 32px;
+
+            .author-header-content {
+                @include flex-column;
+                gap: 24px;
+                max-width: 669px;
+                width: 100%;
+
+                .paragraph-header-author {
+                    font-family: $family-primary;
+                    font-weight: 400;
+                    font-size: $font-size-ss;
+                    color: $clr-primary-medium-grey;
+                    line-height: 28px;
+                    letter-spacing: 0px;
+                    vertical-align: middle;
+                }
+
+                .author-header-title {
+                    font-family: $family-title;
+                    font-weight: 700;
+                    font-size: $font-size-x;
+                    color: $clr-primary-black;
+                    line-height: 64px;
+                    letter-spacing: -2px;
+                    vertical-align: middle;
+                }
+
+                .social-wrapper {
+                    max-width: 112px;
+                    width: 100%;
+                }
+            }
+
+            .man-image {
+                max-width: 251px;
+                width: 100%;
+                min-height: 294px;
+            }
+        }
+    }
+}
+}
+@media (max-width: 1024px) and (min-width:850px) {
+     .author-header {
+    background-color: $clr-primary-lavendar;
+    padding: 128px 0 0 0;
+
+    .author-header_container {
+        padding: 0 80px 0 80px;
+
+        .about-lines {
+            margin-top: 104px;
+            display: flex;
+            width: 100%;
+
+            .first-line {
+                width: 843px;
+                height: 23px;
+                background-color: $clr-primary-yellow;
+            }
+
+            .second-line {
+                width: 282px;
+                height: 23px;
+                background-color: $clr-primary-purple;
+            }
+        }
+
+        .author-header-info {
+            @include flex-row-center;
+            gap: 32px;
+
+            .author-header-content {
+                @include flex-column;
+                gap: 24px;
+                max-width: 669px;
+                width: 100%;
+
+                .paragraph-header-author {
+                    font-family: $family-primary;
+                    font-weight: 400;
+                    font-size: $font-size-ss;
+                    color: $clr-primary-medium-grey;
+                    line-height: 28px;
+                    letter-spacing: 0px;
+                    vertical-align: middle;
+                }
+
+                .author-header-title {
+                    font-family: $family-title;
+                    font-weight: 700;
+                    font-size: $font-size-x;
+                    color: $clr-primary-black;
+                    line-height: 64px;
+                    letter-spacing: -2px;
+                    vertical-align: middle;
+                }
+
+                .social-wrapper {
+                    max-width: 112px;
+                    width: 100%;
+                }
+            }
+
+            .man-image {
+                max-width: 251px;
+                width: 100%;
+                min-height: 294px;
+            }
+        }
+    }
+}
+}
+@media (max-width:850px) and (min-width:768px) {
+      .author-header {
+    background-color: $clr-primary-lavendar;
+    padding: 128px 0 0 0;
+
+    .author-header_container {
+        padding: 0 15px 0 15px;
+
+        .about-lines {
+            margin-top: 104px;
+            display: flex;
+            width: 100%;
+
+            .first-line {
+                width: 843px;
+                height: 23px;
+                background-color: $clr-primary-yellow;
+            }
+
+            .second-line {
+                width: 282px;
+                height: 23px;
+                background-color: $clr-primary-purple;
+            }
+        }
+
+        .author-header-info {
+            @include flex-row-center;
+            gap: 32px;
+
+            .author-header-content {
+                @include flex-column;
+                gap: 24px;
+                max-width: 669px;
+                width: 100%;
+
+                .paragraph-header-author {
+                    font-family: $family-primary;
+                    font-weight: 400;
+                    font-size: $font-size-ss;
+                    color: $clr-primary-medium-grey;
+                    line-height: 28px;
+                    letter-spacing: 0px;
+                    vertical-align: middle;
+                }
+
+                .author-header-title {
+                    font-family: $family-title;
+                    font-weight: 700;
+                    font-size: $font-size-x;
+                    color: $clr-primary-black;
+                    line-height: 64px;
+                    letter-spacing: -2px;
+                    vertical-align: middle;
+                }
+
+                .social-wrapper {
+                    max-width: 112px;
+                    width: 100%;
+                }
+            }
+
+            .man-image {
+                max-width: 251px;
+                width: 100%;
+                min-height: 294px;
+            }
+        }
+    }
+}
+}
+@media (max-width:768px) and (min-width:300px) {
+          .author-header {
+    background-color: $clr-primary-lavendar;
+    padding: 128px 0 0 0;
+
+    .author-header_container {
+        padding: 0 15px 0 15px;
+
+        .about-lines {
+            margin-top: 104px;
+            display: flex;
+            width: 100%;
+
+            .first-line {
+                width: 843px;
+                height: 23px;
+                background-color: $clr-primary-yellow;
+            }
+
+            .second-line {
+                width: 282px;
+                height: 23px;
+                background-color: $clr-primary-purple;
+            }
+        }
+
+        .author-header-info {
+            @include flex-column;
+            gap: 32px;
+
+            .author-header-content {
+                @include flex-column;
+                gap: 24px;
+                max-width: 669px;
+                width: 100%;
+
+                .paragraph-header-author {
+                    font-family: $family-primary;
+                    font-weight: 400;
+                    font-size: $font-size-ss;
+                    color: $clr-primary-medium-grey;
+                    line-height: 28px;
+                    letter-spacing: 0px;
+                    vertical-align: middle;
+                }
+
+                .author-header-title {
+                    font-family: $family-title;
+                    font-weight: 700;
+                    font-size: $font-size-x;
+                    color: $clr-primary-black;
+                    line-height: 64px;
+                    letter-spacing: -2px;
+                    vertical-align: middle;
+                }
+
+                .social-wrapper {
+                    max-width: 112px;
+                    width: 100%;
+                }
+            }
+
+            .man-image {
+                max-width: 251px;
+                width: 100%;
+                min-height: 294px;
+            }
+        }
+    }
+}
+}

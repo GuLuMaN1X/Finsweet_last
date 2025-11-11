@@ -1,0 +1,72 @@
+.join_our_team {
+    padding: 0 0 128px 0;
+
+    .join_container {
+        padding: 0 81px;
+
+        .join-content {
+            @include flex-column-center;
+            justify-content: center;
+
+            .main_btn {
+                display: inline-flex;
+                max-width: 205px;
+                background-color: $clr-primary-yellow;
+                padding: 16px 48px;
+                font-weight: 700;
+                font-size: 18px;
+                line-height: 24px;
+                letter-spacing: 0px;
+                vertical-align: middle;
+                color: $clr-primary-black;
+                font-family: $family-title;
+                transition: $transition-fast;
+
+                &:hover {
+                    background-color: $clr-primary-black;
+                    color: $clr-primary-yellow;
+                }
+
+                &:active {
+                    background-color: #000;
+                    color: $clr-primary-yellow;
+                }
+            }
+
+            .paragraph-join {
+                max-width: 405px;
+                width: 100%;
+                font-family: $family-primary;
+                font-weight: 400;
+                font-size: $font-size-ss;
+                color: $clr-primary-medium-grey;
+                line-height: 28px;
+                letter-spacing: 0px;
+                text-align: center;
+                margin-bottom: 32px;
+            }
+
+            .join-title {
+                max-width: 414px;
+                width: 100%;
+                font-family: $family-title;
+                font-weight: 700;
+                font-size: $font-size-lll;
+                line-height: 48px;
+                letter-spacing: -2px;
+                text-align: center;
+                color: $clr-primary-black;
+                margin-bottom: 16px;
+            }
+        }
+    }
+}
+@media (max-width: 852px) and (min-width:300px) {
+    .join_our_team {
+    padding: 0 0 128px 0;
+
+    .join_container {
+        padding: 0 15px;
+    }
+}
+}

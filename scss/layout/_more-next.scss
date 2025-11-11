@@ -1,0 +1,193 @@
+.more-next__container {
+    padding: 0 80px;
+
+    .more__content-right {
+        @include flex-row-center;
+        gap: 64px;
+
+        .more__content-next {
+            max-width: 519px;
+            width: 100%;
+            @include flex-column;
+            gap: 16px;
+
+            .paragraph-more {
+                font-family: $family-primary;
+                font-weight: 400;
+                font-size: $font-size-ss;
+                color: $clr-primary-black;
+                line-height: 28px;
+                letter-spacing: 0px;
+            }
+
+            .more-min-title {
+                font-family: $family-title;
+                font-weight: 700;
+                font-size: $font-size-l;
+                color: $clr-primary-black;
+                line-height: 32px;
+                letter-spacing: 0px;
+            }
+
+            .more-title {
+                font-family: $family-title;
+                font-weight: 700;
+                font-size: $font-size-lll;
+                color: $clr-primary-black;
+                line-height: 48px;
+                letter-spacing: -2px;
+            }
+        }
+
+        .left {
+            position: relative;
+            .ball {
+                content: "";
+                position: absolute;
+                z-index: 99;
+                left: -35px;
+                top: 203px;
+                width: 74px;
+                border-radius: 50px;
+                height: 74px;
+                background-color: $clr-primary-purple;
+            }
+
+            img {
+                position: relative;
+              
+                
+            }
+        }
+    }
+}
+@media (max-width: 1024px) and (min-width:850px) {
+    .more-next__container {
+    padding: 0 80px;
+
+    .more__content-right {
+        @include flex-column-center;
+        gap: 64px;
+
+        .more__content-next {
+            max-width: 519px;
+            width: 100%;
+            @include flex-column;
+            gap: 16px;
+
+            .paragraph-more {
+                font-family: $family-primary;
+                font-weight: 400;
+                font-size: $font-size-ss;
+                color: $clr-primary-black;
+                line-height: 28px;
+                letter-spacing: 0px;
+            }
+
+            .more-min-title {
+                font-family: $family-title;
+                font-weight: 700;
+                font-size: $font-size-l;
+                color: $clr-primary-black;
+                line-height: 32px;
+                letter-spacing: 0px;
+            }
+
+            .more-title {
+                font-family: $family-title;
+                font-weight: 700;
+                font-size: $font-size-lll;
+                color: $clr-primary-black;
+                line-height: 48px;
+                letter-spacing: -2px;
+            }
+        }
+
+        .left {
+            position: relative;
+            .ball {
+                content: "";
+                position: absolute;
+                z-index: 99;
+                left: -35px;
+                top: 203px;
+                width: 74px;
+                border-radius: 50px;
+                height: 74px;
+                background-color: $clr-primary-purple;
+            }
+
+            img {
+                position: relative;
+            
+                
+            }
+        }
+    }
+}
+}
+@media (max-width: 850px) and (min-width:300px) {
+      .more-next__container {
+    padding: 0 15px;
+
+    .more__content-right {
+        @include flex-column-center;
+        gap: 64px;
+
+        .more__content-next {
+            max-width: 519px;
+            width: 100%;
+            @include flex-column;
+            gap: 16px;
+
+            .paragraph-more {
+                font-family: $family-primary;
+                font-weight: 400;
+                font-size: $font-size-ss;
+                color: $clr-primary-black;
+                line-height: 28px;
+                letter-spacing: 0px;
+            }
+
+            .more-min-title {
+                font-family: $family-title;
+                font-weight: 700;
+                font-size: $font-size-l;
+                color: $clr-primary-black;
+                line-height: 32px;
+                letter-spacing: 0px;
+            }
+
+            .more-title {
+                font-family: $family-title;
+                font-weight: 700;
+                font-size: $font-size-lll;
+                color: $clr-primary-black;
+                line-height: 48px;
+                letter-spacing: -2px;
+            }
+        }
+
+        .left {
+            position: relative;
+            .ball {
+                content: "";
+                position: absolute;
+                z-index: 99;
+                left: -35px;
+                top: 203px;
+                width: 74px;
+                border-radius: 50px;
+                height: 74px;
+                background-color: $clr-primary-purple;
+            }
+
+            img {
+                position: relative;
+     
+                
+            }
+        }
+    }
+}
+}

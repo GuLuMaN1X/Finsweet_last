@@ -1,0 +1,437 @@
+.about{
+    padding: 0px;
+}
+
+.about_header {
+    padding: 80px 0 0 0;
+
+    .about_header__container {
+        padding: 0px 80px;
+        .about-about{
+            position:relative;
+            top: -179px;
+            .about-about-lines{
+                 .first-line {
+                margin-left: 28px;
+                width: 343px;
+                height: 23px;
+                background-color: $clr-primary-purple;
+            }
+
+            .second-line {
+                width: 582px;
+                height: 23px;
+                background-color: $clr-primary-yellow;
+            }
+            }
+        }
+
+        .overview {
+            z-index: 0;
+        }
+
+        .results {
+            position: relative;
+            max-width: 630px;
+            width: 100%;
+            background-color: $clr-primary-yellow;
+            top: -179px;
+            left: 109px;
+            z-index: 99;
+            @include flex-row;
+
+            .view {
+                @include flex-column;
+                padding: 32px;
+
+                .min-title {
+                    font-family: $family-primary;
+                    font-weight: 400;
+                    font-size: $font-size-ss;
+                    color: $clr-primary-black;
+                    line-height: 28px;
+                    letter-spacing: 0px;
+                }
+
+                .total-blog-title {
+                    font-family: $family-title;
+                    font-weight: 700;
+                    font-size: $font-size-xx;
+                    line-height: 64px;
+                    letter-spacing: -2px;
+                    vertical-align: middle;
+                    color: $clr-primary-black;
+                }
+            }
+        }
+
+        .about-header-info {
+            padding: 0 108px 0 38px;
+            @include flex-row;
+
+            .paragraph_about-header {
+                font-family: $family-primary;
+                font-weight: 400;
+                font-size: $font-size-ss;
+                color: $clr-primary-medium-grey;
+                line-height: 28px;
+                letter-spacing: 0px;
+                max-width: 477px;
+                width: 100%;
+            }
+
+            .about-header__titls {
+                padding: 64px;
+                background-color: $clr-primary-white;
+
+                .about-header__title {
+                    margin-top: 16px;
+                    font-family: Sen;
+                    font-weight: 700;
+                    font-size: $font-size-x;
+                    line-height: 64px;
+                    letter-spacing: -2px;
+                    z-index: 99;
+                }
+
+                .min-title {
+                    font-family: $family-primary;
+                    font-weight: 500;
+                    font-size: $font-size-ss;
+                    line-height: 20px;
+                    letter-spacing: 3px;
+                    text-transform: uppercase;
+                    color: $clr-primary-black;
+                }
+            }
+        }
+    }
+}
+@media (max-width: 1024px) and (min-width:850px) {
+    .about_header {
+    padding: 80px 0 0 0;
+
+    .about_header__container {
+        padding: 0px 80px;
+        .about-about{
+            position:relative;
+            top: -179px;
+            left: 10px;
+            .about-about-lines{
+                 .first-line {
+                margin-left: -28px;
+                width: 343px;
+                height: 23px;
+                background-color: $clr-primary-purple;
+            }
+
+            .second-line {
+                width: 582px;
+                height: 23px;
+                background-color: $clr-primary-yellow;
+            }
+            }
+        }
+
+        .overview {
+            z-index: 0;
+        }
+
+        .results {
+            position: relative;
+            max-width: 630px;
+            width: 100%;
+            background-color: $clr-primary-yellow;
+            top: -179px;
+            left: 63px;
+            z-index: 99;
+            @include flex-row;
+
+            .view {
+                @include flex-column;
+                padding: 32px;
+
+                .min-title {
+                    font-family: $family-primary;
+                    font-weight: 400;
+                    font-size: $font-size-ss;
+                    color: $clr-primary-black;
+                    line-height: 28px;
+                    letter-spacing: 0px;
+                }
+
+                .total-blog-title {
+                    font-family: $family-title;
+                    font-weight: 700;
+                    font-size: $font-size-xx;
+                    line-height: 64px;
+                    letter-spacing: -2px;
+                    vertical-align: middle;
+                    color: $clr-primary-black;
+                }
+            }
+        }
+
+        .about-header-info {
+            padding: 0 108px 24px 38px;
+            @include flex-column-center;
+            justify-content: center;
+
+            .paragraph_about-header {
+                font-family: $family-primary;
+                font-weight: 400;
+                font-size: $font-size-ss;
+                color: $clr-primary-medium-grey;
+                line-height: 28px;
+                letter-spacing: 0px;
+                max-width: 518px;
+                width: 100%;
+            }
+
+            .about-header__titls {
+                padding: 64px 64px 24px 64px;
+                background-color: $clr-primary-white;
+
+                .about-header__title {
+                    margin-top: 16px;
+                    font-family: Sen;
+                    font-weight: 700;
+                    font-size: $font-size-x;
+                    line-height: 64px;
+                    letter-spacing: -2px;
+                    z-index: 99;
+                }
+
+                .min-title {
+                    font-family: $family-primary;
+                    font-weight: 500;
+                    font-size: $font-size-ss;
+                    line-height: 20px;
+                    letter-spacing: 3px;
+                    text-transform: uppercase;
+                    color: $clr-primary-black;
+                }
+            }
+        }
+    }
+}
+}   
+
+@media (max-width: 850px) and (min-width:576px) {
+      .about_header {
+    padding: 80px 0 0 0;
+
+    .about_header__container {
+        padding: 0px 15px;
+        .about-about{
+            position:relative;
+            top: -179px;
+            left: 10px;
+            .about-about-lines{
+                 .first-line {
+                margin-left: -25px;
+                width: 343px;
+                height: 23px;
+                background-color: $clr-primary-purple;
+            }
+
+            .second-line {
+                width: 582px;
+                height: 23px;
+                background-color: $clr-primary-yellow;
+            }
+            }
+        }
+
+        .overview {
+            z-index: 0;
+        }
+
+        .results {
+            position: relative;
+            max-width: 630px;
+            width: 100%;
+            background-color: $clr-primary-yellow;
+            top: -179px;
+            left: 0px;
+            z-index: 99;
+            @include flex-row;
+
+            .view {
+                @include flex-column;
+                padding: 32px;
+
+                .min-title {
+                    font-family: $family-primary;
+                    font-weight: 400;
+                    font-size: $font-size-ss;
+                    color: $clr-primary-black;
+                    line-height: 28px;
+                    letter-spacing: 0px;
+                }
+
+                .total-blog-title {
+                    font-family: $family-title;
+                    font-weight: 700;
+                    font-size: $font-size-xx;
+                    line-height: 64px;
+                    letter-spacing: -2px;
+                    vertical-align: middle;
+                    color: $clr-primary-black;
+                }
+            }
+        }
+
+        .about-header-info {
+            padding: 0 18px 24px 18px;
+            @include flex-column-center;
+            justify-content: center;
+
+            .paragraph_about-header {
+                font-family: $family-primary;
+                font-weight: 400;
+                font-size: $font-size-ss;
+                color: $clr-primary-medium-grey;
+                line-height: 28px;
+                letter-spacing: 0px;
+                max-width: 518px;
+                width: 100%;
+            }
+
+            .about-header__titls {
+                padding: 32px 32px 24px 32px;
+                background-color: $clr-primary-white;
+
+                .about-header__title {
+                    margin-top: 16px;
+                    font-family: Sen;
+                    font-weight: 700;
+                    font-size: $font-size-x;
+                    line-height: 64px;
+                    letter-spacing: -2px;
+                    z-index: 99;
+                }
+
+                .min-title {
+                    font-family: $family-primary;
+                    font-weight: 500;
+                    font-size: $font-size-ss;
+                    line-height: 20px;
+                    letter-spacing: 3px;
+                    text-transform: uppercase;
+                    color: $clr-primary-black;
+                }
+            }
+        }
+    }
+}
+}
+@media (max-width: 576px) and (min-width:300px) {
+       .about_header {
+    padding: 80px 0 128px 0;
+
+    .about_header__container {
+        padding: 0px 15px;
+        @include flex-column-center;
+        .about-about{
+            position:static;
+            margin-top: 24px;
+            .about-about-lines{
+                display: none;
+                 .first-line {
+                margin-left: -25px;
+                width: 343px;
+                height: 23px;
+                background-color: $clr-primary-purple;
+            }
+
+            .second-line {
+                width: 582px;
+                height: 23px;
+                background-color: $clr-primary-yellow;
+            }
+            }
+        }
+
+        .overview {
+            z-index: 0;
+            display: none;
+        }
+
+        .results {
+            position: static;
+            max-width: 206px;
+            width: 100%;
+            background-color: $clr-primary-yellow;
+            z-index: 99;
+            @include flex-column-center;
+            justify-content: center;
+            .view {
+                @include flex-column;
+                padding: 32px;
+
+                .min-title {
+                    font-family: $family-primary;
+                    font-weight: 400;
+                    font-size: $font-size-ss;
+                    color: $clr-primary-black;
+                    line-height: 28px;
+                    letter-spacing: 0px;
+                }
+
+                .total-blog-title {
+                    font-family: $family-title;
+                    font-weight: 700;
+                    font-size: $font-size-xx;
+                    line-height: 64px;
+                    letter-spacing: -2px;
+                    vertical-align: middle;
+                    color: $clr-primary-black;
+                }
+            }
+        }
+
+        .about-header-info {
+            padding: 0 18px 24px 18px;
+            @include flex-column-center;
+            justify-content: center;
+
+            .paragraph_about-header {
+                font-family: $family-primary;
+                font-weight: 400;
+                font-size: $font-size-ss;
+                color: $clr-primary-medium-grey;
+                line-height: 28px;
+                letter-spacing: 0px;
+                max-width: 518px;
+                width: 100%;
+            }
+
+            .about-header__titls {
+                padding: 32px 32px 24px 32px;
+                background-color: $clr-primary-white;
+
+                .about-header__title {
+                    margin-top: 16px;
+                    font-family: Sen;
+                    font-weight: 700;
+                    font-size: $font-size-x;
+                    line-height: 64px;
+                    letter-spacing: -2px;
+                    z-index: 99;
+                }
+
+                .min-title {
+                    font-family: $family-primary;
+                    font-weight: 500;
+                    font-size: $font-size-ss;
+                    line-height: 20px;
+                    letter-spacing: 3px;
+                    text-transform: uppercase;
+                    color: $clr-primary-black;
+                }
+            }
+        }
+    }
+}
+}

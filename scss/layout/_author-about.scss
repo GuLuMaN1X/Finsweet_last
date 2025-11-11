@@ -1,0 +1,925 @@
+.author-about {
+    padding: 0 0 128px 0;
+
+    .authors_container {
+        padding: 0 81px;
+        @include flex-column;
+
+        .testimotionals_container {
+            margin-top: 96px;
+            max-width: 1280px;
+            width: 100%;
+            background-color: $clr-primary-light-yellow;
+            @include flex-row;
+            padding: 80px 81px;
+
+            .right_content {
+                @include flex-row;
+
+                .info_content {
+                    margin-left: 96px;
+                    margin-bottom: auto;
+
+                    .profile {
+                        @include flex-row;
+                        gap: 141px;
+
+                        .button_content {
+                            .btn-back {
+                                display: inline-flex !important;
+                                justify-content: center;
+                                align-items: center;
+                                width: 48px;
+                                height: 48px;
+                                background-color: $clr-primary-white;
+                                border-radius: 25px;
+                                transition: $transition-fast;
+
+                                &:hover {
+                                    transform: scale(1.4);
+                                    background-color: $clr-primary-black;
+                                    color: $clr-primary-white;
+                                }
+                            }
+
+                            .btn-next {
+                                margin-left: 24px;
+                                display: inline-flex !important;
+                                justify-content: center;
+                                align-items: center;
+                                width: 48px;
+                                height: 48px;
+                                background-color: $clr-primary-white;
+                                border-radius: 25px;
+                                transition: $transition-fast;
+
+                                &:hover {
+                                    transform: scale(1.4);
+                                    background-color: $clr-primary-black;
+                                    color: $clr-primary-white;
+                                }
+                            }
+                        }
+
+                        .penis {
+                            @include flex-row;
+                        }
+
+                        .profile-info {
+                            margin-left: 16px;
+
+                            .addres-info {
+                                font-family: $family-primary;
+                                font-weight: 400;
+                                font-size: $font-size-ss;
+                                line-height: 28px;
+                                letter-spacing: 0px;
+                                color: $clr-primary-medium-grey;
+                            }
+
+                            .name-info {
+                                font-family: $family-title;
+                                font-weight: 700;
+                                font-size: $font-size-l;
+                                line-height: 32px;
+                                letter-spacing: 0px;
+                                color: $clr-primary-black;
+                            }
+                        }
+                    }
+
+                    .info-title {
+                        font-family: $family-title;
+                        font-weight: 700;
+                        font-size: $font-size-l;
+                        line-height: 32px;
+                        letter-spacing: 0px;
+                        color: $clr-primary-black;
+                        max-width: 469px;
+                        margin-bottom: 121px;
+                    }
+                }
+            }
+
+
+            .separator {
+                background-color: $clr-primary-medium-grey;
+                opacity: 0.5;
+                height: 310px;
+                width: 1px;
+            }
+
+            .head_content {
+                max-width: 349px;
+                margin-right: 80px;
+                margin-bottom: auto;
+
+                .paragraph-testimotionals {
+                    font-family: $family-primary;
+                    font-weight: 400;
+                    font-size: $font-size-ss;
+                    line-height: 28px;
+                    letter-spacing: 0px;
+                    color: $clr-primary-black;
+                    max-width: 349px;
+                }
+
+                .testimotionals-title {
+                    font-family: $family-title;
+                    font-weight: 700;
+                    font-size: $font-size-lll;
+                    line-height: 48px;
+                    letter-spacing: -2px;
+                    color: $clr-primary-black;
+                    max-width: 345px;
+                    margin-top: 12px;
+                    margin-bottom: 16px;
+                }
+
+                .mini-title {
+                    font-family: $family-primary;
+                    font-weight: 600;
+                    font-size: $font-size-ss;
+                    line-height: 20px;
+                    letter-spacing: 3px;
+                    text-transform: uppercase;
+                    color: $clr-primary-black;
+                }
+            }
+        }
+
+        .component {
+            @include flex-row;
+            flex-wrap: wrap;
+            gap: 74px;
+
+            .featured_in {
+                @include flex-column;
+                font-family: $family-primary;
+                font-weight: 700;
+                font-size: $font-size-l;
+                line-height: 32px;
+                letter-spacing: 0px;
+                color: $clr-primary-medium-grey;
+
+                span {
+                    font-family: $family-primary;
+                    font-weight: 400;
+                    font-size: $font-size-s;
+                    color: $clr-primary-medium-grey;
+                    line-height: 20px;
+                    letter-spacing: 0px;
+                    opacity: 0.5;
+                }
+            }
+        }
+
+        .authors_block {
+            @include flex-row;
+            gap: 16px;
+            flex-wrap: wrap;
+            margin-bottom: 96px;
+            justify-content: center;
+
+            .authors-item {
+                @include flex-column-center;
+                max-width: 296px;
+                width: 100%;
+                background-color: $clr-primary-light-grey;
+                padding: 40px 28px;
+                transition: $transition-fast;
+
+                &:hover {
+                    background-color: $clr-primary-light-yellow;
+                }
+
+                .author-photo {
+                    margin-bottom: 20px;
+                }
+
+                .company {
+                    font-family: $family-primary;
+                    font-weight: 400;
+                    font-size: $font-size-s;
+                    line-height: 20px;
+                    letter-spacing: 0px;
+                    text-align: center;
+                    color: $clr-primary-medium-grey;
+                    margin-bottom: 20px;
+                }
+
+                .author-name {
+                    font-family: $family-title;
+                    font-weight: 700;
+                    font-size: $font-size-ll;
+                    line-height: 40px;
+                    letter-spacing: -1px;
+                    color: $clr-primary-black;
+                }
+            }
+        }
+
+        .authors-title {
+            text-align: center;
+            font-family: $family-title;
+            font-weight: 700;
+            font-size: $font-size-lll;
+            line-height: 48px;
+            letter-spacing: -2px;
+            margin-bottom: 48px;
+        }
+    }
+}
+@media (max-width: 850px) and (min-width:476px) {
+    .authors {
+        padding: 0 0 128px 0;
+
+        .authors_container {
+            padding: 0 15px;
+            @include flex-column-center;
+
+            .component {
+                @include flex-row;
+                justify-content: center;
+                flex-wrap: wrap;
+                gap: 74px;
+
+                .featured_in {
+                    @include flex-column;
+                    font-family: $family-primary;
+                    font-weight: 700;
+                    font-size: $font-size-l;
+                    line-height: 32px;
+                    letter-spacing: 0px;
+                    color: $clr-primary-medium-grey;
+
+                    span {
+                        font-family: $family-primary;
+                        font-weight: 400;
+                        font-size: $font-size-s;
+                        color: $clr-primary-medium-grey;
+                        line-height: 20px;
+                        letter-spacing: 0px;
+                        opacity: 0.5;
+                    }
+                }
+            }
+
+            .authors_block {
+                @include flex-row;
+                gap: 16px;
+                flex-wrap: wrap;
+                justify-content: space-between;
+
+                .authors-item {
+                    @include flex-column-center;
+                    max-width: 296px;
+                    width: 100%;
+                    background-color: $clr-primary-light-grey;
+                    padding: 40px 28px;
+                    transition: $transition-fast;
+
+                    &:hover {
+                        background-color: $clr-primary-light-yellow;
+                    }
+
+                    .author-photo {
+                        margin-bottom: 20px;
+                    }
+
+                    .company {
+                        font-family: $family-primary;
+                        font-weight: 400;
+                        font-size: $font-size-s;
+                        line-height: 20px;
+                        letter-spacing: 0px;
+                        text-align: center;
+                        color: $clr-primary-medium-grey;
+                        margin-bottom: 20px;
+                    }
+
+                    .author-name {
+                        font-family: $family-title;
+                        font-weight: 700;
+                        font-size: $font-size-ll;
+                        line-height: 40px;
+                        letter-spacing: -1px;
+                        color: $clr-primary-black;
+                    }
+                }
+            }
+
+            .authors-title {
+                text-align: center;
+                font-family: $family-title;
+                font-weight: 700;
+                font-size: $font-size-lll;
+                line-height: 48px;
+                letter-spacing: -2px;
+                margin-bottom: 48px;
+            }
+        }
+    }
+}
+
+@media (max-width: 1376px) and (min-width:300px) {
+    .authors {
+        padding: 0 0 128px 0;
+
+        .authors_container {
+            padding: 0 81px;
+            @include flex-column;
+
+            .testimotionals_container {
+                margin-top: 96px;
+                max-width: 1280px;
+                width: 100%;
+                background-color: $clr-primary-light-yellow;
+                @include flex-row;
+                padding: 80px 81px;
+
+                .right_content {
+                    @include flex-row;
+
+                    .info_content {
+                        margin-left: 96px;
+                        margin-bottom: auto;
+
+                        .profile {
+                            @include flex-column;
+                            gap: 0px;
+
+                            .button_content {
+                                .btn-back {
+                                    display: inline-flex !important;
+                                    justify-content: center;
+                                    align-items: center;
+                                    width: 48px;
+                                    height: 48px;
+                                    background-color: $clr-primary-white;
+                                    border-radius: 25px;
+                                    transition: $transition-fast;
+
+                                    &:hover {
+                                        transform: scale(1.4);
+                                        background-color: $clr-primary-black;
+                                        color: $clr-primary-white;
+                                    }
+                                }
+
+                                .btn-next {
+                                    margin-left: 24px;
+                                    display: inline-flex !important;
+                                    justify-content: center;
+                                    align-items: center;
+                                    width: 48px;
+                                    height: 48px;
+                                    background-color: $clr-primary-white;
+                                    border-radius: 25px;
+                                    transition: $transition-fast;
+
+                                    &:hover {
+                                        transform: scale(1.4);
+                                        background-color: $clr-primary-black;
+                                        color: $clr-primary-white;
+                                    }
+                                }
+                            }
+
+                            .penis {
+                                @include flex-column;
+                                margin-bottom: 10px;
+                            }
+
+                            .profile-info {
+                                margin-left: 16px;
+
+                                .addres-info {
+                                    font-family: $family-primary;
+                                    font-weight: 400;
+                                    font-size: $font-size-ss;
+                                    line-height: 28px;
+                                    letter-spacing: 0px;
+                                    color: $clr-primary-medium-grey;
+                                }
+
+                                .name-info {
+                                    font-family: $family-title;
+                                    font-weight: 700;
+                                    font-size: $font-size-l;
+                                    line-height: 32px;
+                                    letter-spacing: 0px;
+                                    color: $clr-primary-black;
+                                }
+                            }
+                        }
+
+                        .info-title {
+                            font-family: $family-title;
+                            font-weight: 700;
+                            font-size: $font-size-l;
+                            line-height: 32px;
+                            letter-spacing: 0px;
+                            color: $clr-primary-black;
+                            max-width: 469px;
+                            margin-bottom: 30px;
+                        }
+                    }
+                }
+
+
+                .separator {
+                    background-color: $clr-primary-medium-grey;
+                    opacity: 0.5;
+                    height: 310px;
+                    width: 1px;
+                }
+
+                .head_content {
+                    max-width: 349px;
+                    margin-right: 80px;
+                    margin-bottom: auto;
+
+                    .paragraph-testimotionals {
+                        font-family: $family-primary;
+                        font-weight: 400;
+                        font-size: $font-size-ss;
+                        line-height: 28px;
+                        letter-spacing: 0px;
+                        color: $clr-primary-black;
+                        max-width: 349px;
+                    }
+
+                    .testimotionals-title {
+                        font-family: $family-title;
+                        font-weight: 700;
+                        font-size: $font-size-lll;
+                        line-height: 48px;
+                        letter-spacing: -2px;
+                        color: $clr-primary-black;
+                        max-width: 345px;
+                        margin-top: 12px;
+                        margin-bottom: 16px;
+                    }
+
+                    .mini-title {
+                        font-family: $family-primary;
+                        font-weight: 600;
+                        font-size: $font-size-ss;
+                        line-height: 20px;
+                        letter-spacing: 3px;
+                        text-transform: uppercase;
+                        color: $clr-primary-black;
+                    }
+                }
+            }
+
+            .component {
+                @include flex-row;
+                flex-wrap: wrap;
+                gap: 74px;
+
+                .featured_in {
+                    @include flex-column;
+                    font-family: $family-primary;
+                    font-weight: 700;
+                    font-size: $font-size-l;
+                    line-height: 32px;
+                    letter-spacing: 0px;
+                    color: $clr-primary-medium-grey;
+
+                    span {
+                        font-family: $family-primary;
+                        font-weight: 400;
+                        font-size: $font-size-s;
+                        color: $clr-primary-medium-grey;
+                        line-height: 20px;
+                        letter-spacing: 0px;
+                        opacity: 0.5;
+                    }
+                }
+            }
+
+            .authors_block {
+                @include flex-row;
+                gap: 16px;
+                flex-wrap: wrap;
+                margin-bottom: 96px;
+
+                .authors-item {
+                    @include flex-column-center;
+                    max-width: 296px;
+                    width: 100%;
+                    background-color: $clr-primary-light-grey;
+                    padding: 40px 28px;
+                    transition: $transition-fast;
+
+                    &:hover {
+                        background-color: $clr-primary-light-yellow;
+                    }
+
+                    .author-photo {
+                        margin-bottom: 20px;
+                    }
+
+                    .company {
+                        font-family: $family-primary;
+                        font-weight: 400;
+                        font-size: $font-size-s;
+                        line-height: 20px;
+                        letter-spacing: 0px;
+                        text-align: center;
+                        color: $clr-primary-medium-grey;
+                        margin-bottom: 20px;
+                    }
+
+                    .author-name {
+                        font-family: $family-title;
+                        font-weight: 700;
+                        font-size: $font-size-ll;
+                        line-height: 40px;
+                        letter-spacing: -1px;
+                        color: $clr-primary-black;
+                    }
+                }
+            }
+
+            .authors-title {
+                text-align: center;
+                font-family: $family-title;
+                font-weight: 700;
+                font-size: $font-size-lll;
+                line-height: 48px;
+                letter-spacing: -2px;
+                margin-bottom: 48px;
+            }
+        }
+    }
+
+    @media (max-width: 850px) and (min-width:300px) {
+        .authors {
+            padding: 0 0 128px 0;
+
+            .authors_container {
+                padding: 0 15px;
+                @include flex-column-center;
+
+                .testimotionals_container {
+                    margin-top: 96px;
+                    max-width: 1280px;
+                    width: 100%;
+                    background-color: $clr-primary-light-yellow;
+                    @include flex-column-center;
+                    justify-content: center;
+                    padding: 80px 15px;
+
+                    .right_content {
+                        @include flex-row;
+
+                        .info_content {
+                            margin-left: 0px;
+                            margin-bottom: auto;
+
+                            .profile {
+                                @include flex-column;
+                                gap: 0px;
+
+                                .button_content {
+                                    .btn-back {
+                                        display: inline-flex !important;
+                                        justify-content: center;
+                                        align-items: center;
+                                        width: 48px;
+                                        height: 48px;
+                                        background-color: $clr-primary-white;
+                                        border-radius: 25px;
+                                        transition: $transition-fast;
+
+                                        &:hover {
+                                            transform: scale(1.4);
+                                            background-color: $clr-primary-black;
+                                            color: $clr-primary-white;
+                                        }
+                                    }
+
+                                    .btn-next {
+                                        margin-left: 24px;
+                                        display: inline-flex !important;
+                                        justify-content: center;
+                                        align-items: center;
+                                        width: 48px;
+                                        height: 48px;
+                                        background-color: $clr-primary-white;
+                                        border-radius: 25px;
+                                        transition: $transition-fast;
+
+                                        &:hover {
+                                            transform: scale(1.4);
+                                            background-color: $clr-primary-black;
+                                            color: $clr-primary-white;
+                                        }
+                                    }
+                                }
+
+                                .penis {
+                                    @include flex-column;
+                                }
+
+                                .profile-info {
+                                    margin-left: 16px;
+
+                                    .addres-info {
+                                        font-family: $family-primary;
+                                        font-weight: 400;
+                                        font-size: $font-size-ss;
+                                        line-height: 28px;
+                                        letter-spacing: 0px;
+                                        color: $clr-primary-medium-grey;
+                                    }
+
+                                    .name-info {
+                                        font-family: $family-title;
+                                        font-weight: 700;
+                                        font-size: $font-size-l;
+                                        line-height: 32px;
+                                        letter-spacing: 0px;
+                                        color: $clr-primary-black;
+                                    }
+                                }
+                            }
+
+                            .info-title {
+                                font-family: $family-title;
+                                font-weight: 700;
+                                font-size: $font-size-l;
+                                line-height: 32px;
+                                letter-spacing: 0px;
+                                color: $clr-primary-black;
+                                max-width: 469px;
+                                margin-bottom: 30px;
+                                margin-top: 15px;
+                            }
+                        }
+                    }
+
+
+                    .separator {
+                        background-color: $clr-primary-medium-grey;
+                        opacity: 0.5;
+                        height: 1px;
+                        width: 310px;
+                        transition: $transition-fast;
+                    }
+
+                    .head_content {
+                        max-width: 469px;
+                        width: 100%;
+                        margin-right: 0px;
+                        margin-bottom: 15px;
+
+                        .paragraph-testimotionals {
+                            font-family: $family-primary;
+                            font-weight: 400;
+                            font-size: $font-size-ss;
+                            line-height: 28px;
+                            letter-spacing: 0px;
+                            color: $clr-primary-black;
+                            max-width: 349px;
+                        }
+
+                        .testimotionals-title {
+                            font-family: $family-title;
+                            font-weight: 700;
+                            font-size: $font-size-lll;
+                            line-height: 48px;
+                            letter-spacing: -2px;
+                            color: $clr-primary-black;
+                            max-width: 345px;
+                            margin-top: 12px;
+                            margin-bottom: 16px;
+                        }
+
+                        .mini-title {
+                            font-family: $family-primary;
+                            font-weight: 600;
+                            font-size: $font-size-ss;
+                            line-height: 20px;
+                            letter-spacing: 3px;
+                            text-transform: uppercase;
+                            color: $clr-primary-black;
+                        }
+                    }
+                }
+
+                .component {
+                    @include flex-row;
+                    flex-wrap: wrap;
+                    gap: 74px;
+
+                    .featured_in {
+                        @include flex-column;
+                        font-family: $family-primary;
+                        font-weight: 700;
+                        font-size: $font-size-l;
+                        line-height: 32px;
+                        letter-spacing: 0px;
+                        color: $clr-primary-medium-grey;
+
+                        span {
+                            font-family: $family-primary;
+                            font-weight: 400;
+                            font-size: $font-size-s;
+                            color: $clr-primary-medium-grey;
+                            line-height: 20px;
+                            letter-spacing: 0px;
+                            opacity: 0.5;
+                        }
+                    }
+                }
+
+                .component {
+                    @include flex-row;
+                    justify-content: center;
+                    flex-wrap: wrap;
+                    gap: 74px;
+
+                    .featured_in {
+                        @include flex-column;
+                        font-family: $family-primary;
+                        font-weight: 700;
+                        font-size: $font-size-l;
+                        line-height: 32px;
+                        letter-spacing: 0px;
+                        color: $clr-primary-medium-grey;
+
+                        span {
+                            font-family: $family-primary;
+                            font-weight: 400;
+                            font-size: $font-size-s;
+                            color: $clr-primary-medium-grey;
+                            line-height: 20px;
+                            letter-spacing: 0px;
+                            opacity: 0.5;
+                        }
+                    }
+                }
+
+                .authors_block {
+                    @include flex-row;
+                    gap: 16px;
+                    flex-wrap: wrap;
+                    justify-content: center;
+
+                    .authors-item {
+                        @include flex-column-center;
+                        max-width: 296px;
+                        width: 100%;
+                        background-color: $clr-primary-light-grey;
+                        padding: 40px 28px;
+                        transition: $transition-fast;
+
+                        &:hover {
+                            background-color: $clr-primary-light-yellow;
+                        }
+
+                        .author-photo {
+                            margin-bottom: 20px;
+                        }
+
+                        .company {
+                            font-family: $family-primary;
+                            font-weight: 400;
+                            font-size: $font-size-s;
+                            line-height: 20px;
+                            letter-spacing: 0px;
+                            text-align: center;
+                            color: $clr-primary-medium-grey;
+                            margin-bottom: 20px;
+                        }
+
+                        .author-name {
+                            font-family: $family-title;
+                            font-weight: 700;
+                            font-size: $font-size-ll;
+                            line-height: 40px;
+                            letter-spacing: -1px;
+                            color: $clr-primary-black;
+                        }
+                    }
+                }
+
+                .authors-title {
+                    text-align: center;
+                    font-family: $family-title;
+                    font-weight: 700;
+                    font-size: $font-size-lll;
+                    line-height: 48px;
+                    letter-spacing: -2px;
+                    margin-bottom: 48px;
+                }
+            }
+        }
+    }
+}
+
+@media (max-width: 476px) and (min-width:300px) {
+    .authors {
+        padding: 0 0 128px 0;
+
+        .authors_container {
+            padding: 0 15px;
+            @include flex-column-center;
+
+            .separator {
+                display: none !important;
+                background-color: $clr-primary-medium-grey;
+                opacity: 0.5;
+                height: 1px;
+                width: 310px;
+                transition: $transition-fast;
+            }
+
+
+            .component {
+                @include flex-row;
+                justify-content: center;
+                flex-wrap: wrap;
+                gap: 74px;
+
+                .featured_in {
+                    @include flex-column;
+                    font-family: $family-primary;
+                    font-weight: 700;
+                    font-size: $font-size-l;
+                    line-height: 32px;
+                    letter-spacing: 0px;
+                    color: $clr-primary-medium-grey;
+
+                    span {
+                        font-family: $family-primary;
+                        font-weight: 400;
+                        font-size: $font-size-s;
+                        color: $clr-primary-medium-grey;
+                        line-height: 20px;
+                        letter-spacing: 0px;
+                        opacity: 0.5;
+                    }
+                }
+            }
+
+            .authors_block {
+                @include flex-row;
+                gap: 16px;
+                flex-wrap: wrap;
+                justify-content: center;
+
+                .authors-item {
+                    @include flex-column-center;
+                    max-width: 296px;
+                    width: 100%;
+                    background-color: $clr-primary-light-grey;
+                    padding: 40px 28px;
+                    transition: $transition-fast;
+
+                    &:hover {
+                        background-color: $clr-primary-light-yellow;
+                    }
+
+                    .author-photo {
+                        margin-bottom: 20px;
+                    }
+
+                    .company {
+                        font-family: $family-primary;
+                        font-weight: 400;
+                        font-size: $font-size-s;
+                        line-height: 20px;
+                        letter-spacing: 0px;
+                        text-align: center;
+                        color: $clr-primary-medium-grey;
+                        margin-bottom: 20px;
+                    }
+
+                    .author-name {
+                        font-family: $family-title;
+                        font-weight: 700;
+                        font-size: $font-size-ll;
+                        line-height: 40px;
+                        letter-spacing: -1px;
+                        color: $clr-primary-black;
+                    }
+                }
+            }
+
+            .authors-title {
+                text-align: center;
+                font-family: $family-title;
+                font-weight: 700;
+                font-size: $font-size-lll;
+                line-height: 48px;
+                letter-spacing: -2px;
+                margin-bottom: 48px;
+            }
+        }
+    }
+}

@@ -1,0 +1,129 @@
+.choose {
+    padding: 128px 0 128px 0;
+    .choose_container {
+        padding: 0 81px;
+        @include flex-column;
+
+        .choose-title {
+            text-align: center;
+            margin-bottom: 48px;
+            font-family: $family-title;
+            font-weight: 700;
+            font-size: $font-size-lll;
+            line-height: 48px;
+            letter-spacing: -2px;
+            color: $clr-primary-black;
+        }
+
+        .cateories {
+            @include flex-row;
+            gap: 16px;
+            flex-wrap: wrap;
+            .item-cateories {
+                width: 100%;
+                max-width: 296px;
+                height: 228px;
+                border: 1px solid $clr-primary-light-grey;
+                padding: 32px;
+                background-color: transparent;
+                transition: $transition-fast;
+
+                &:hover {
+                    background-color: $clr-primary-yellow;
+                }
+
+                .paragraph-cateories {
+                    font-family: $family-primary;
+                    font-weight: 400;
+                    font-size: $font-size-ss;
+                    line-height: 28px;
+                    letter-spacing: 0px;
+                    color: $clr-primary-medium-grey;
+                }
+
+                .cateories-title {
+                    font-family: $family-title;
+                    font-weight: 700;
+                    font-size: $font-size-ll;
+                    line-height: 40px;
+                    letter-spacing: -1px;
+                    margin-bottom: 4px;
+                }
+
+                .icon-cateories {
+                    width: 48px;
+                    height: 48px;
+                    background-color: $clr-primary-light-yellow;
+                    border-radius: 10px;
+                    margin-bottom: 16px;
+                }
+            }
+        }
+    }
+}
+@media (max-width: 850px) and (min-width:300px) {
+    .choose {
+    padding: 128px 0 128px 0;
+    .choose_container {
+        padding: 0 15px;
+        @include flex-column;
+
+        .choose-title {
+            text-align: center;
+            margin-bottom: 48px;
+            font-family: $family-title;
+            font-weight: 700;
+            font-size: $font-size-ll;
+            line-height: 48px;
+            letter-spacing: -2px;
+            color: $clr-primary-black;
+        }
+
+        .cateories {
+            @include flex-row-center;
+            justify-content: center;
+            gap: 16px;
+            flex-wrap: wrap;
+            .item-cateories {
+                width: 100%;
+                max-width: 296px;
+                height: 228px;
+                border: 1px solid $clr-primary-light-grey;
+                padding: 32px;
+                background-color: transparent;
+                transition: $transition-fast;
+
+                &:hover {
+                    background-color: $clr-primary-yellow;
+                }
+
+                .paragraph-cateories {
+                    font-family: $family-primary;
+                    font-weight: 400;
+                    font-size: $font-size-s;
+                    line-height: 28px;
+                    letter-spacing: 0px;
+                    color: $clr-primary-medium-grey;
+                }
+
+                .cateories-title {
+                    font-family: $family-title;
+                    font-weight: 700;
+                    font-size: $font-size-l;
+                    line-height: 40px;
+                    letter-spacing: -1px;
+                    margin-bottom: 4px;
+                }
+
+                .icon-cateories {
+                    width: 48px;
+                    height: 48px;
+                    background-color: $clr-primary-light-yellow;
+                    border-radius: 10px;
+                    margin-bottom: 16px;
+                }
+            }
+        }
+    }
+}
+}
